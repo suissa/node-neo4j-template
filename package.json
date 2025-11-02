@@ -4,7 +4,7 @@
 , "author": "Aseem Kishore <aseem.kishore@gmail.com>"
 , "private": true
 , "dependencies":
-  { "express": "~3.2.0"
+  { "express": "~5.1.0"
   , "jade": "~0.26.3"
   , "neo4j": "~0.2.20"
   }
